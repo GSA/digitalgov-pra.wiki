@@ -1,4 +1,4 @@
-Welcome to the plainlanguage.gov wiki!
+Welcome to the pra.gov wiki!
 
 ## Site documentation
 
