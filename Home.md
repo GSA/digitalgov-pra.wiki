@@ -3,6 +3,7 @@ Welcome to the plainlanguage.gov wiki!
 ## Site documentation
 
 * [[Add an agency contact | add-an-agency-contact]]
+* [[Add an glossary term | add-a-glossary-term]]
 
 ## Further reading
 
