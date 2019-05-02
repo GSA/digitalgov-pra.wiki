@@ -15,6 +15,7 @@
 ### Launch specific information
 Upon launch of the website:
 * Delete the `/robots.txt` file to allow search engines to index content 
+* If needed, a sitemap.xml is automatically generated and is available at `/sitemap.xml`
 
 ## Further reading
 - [Slide deck](files/GitHub-Training.pdf) from in-person training
