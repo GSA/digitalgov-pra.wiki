@@ -2,4 +2,4 @@ In order to upload your own PDF to the website (rather than linking to an extern
 
 * Navigate to the [pra.gov/assets/uploads/](https://github.com/GSA/pra.gov/tree/demo/assets/uploads) folder on GitHub
 * Click the `Upload files` button
-  [[images/upload-file.png]]
+[[images/upload-file.png]]
