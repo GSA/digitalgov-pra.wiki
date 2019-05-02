@@ -1,4 +1,4 @@
-# Add a subpage
+## Add a subpage
 To add a subpage to an existing section, create a new file within the section's folder.
 
 For example, if a new page needs to be added to the "Additional resources" section, start by navigating to `/_pages/additional-resources/` in GitHub and once in the proper folder, follow these steps:
@@ -14,7 +14,7 @@ For example, if a new page needs to be added to the "Additional resources" secti
   This title will be used for the main page heading, as well as the link in the section's side navigation.
 * Continue adding content to the page beneath the front matter. Once completed, commit the file on a new branch in order to start the pull request process.
 
-# Remove a subpage
+## Remove a subpage
 * To remove a subpage from an existing section, start by navigating to the proper folder in GitHub
 * Once on the page to be removed, click the trash can icon in the top right corner of the screen [[images/delete-file.png]]
 * Once completed, commit the file on a new branch in order to start the pull request process.
