@@ -1,9 +1,16 @@
 Welcome to the pra.gov wiki!
 
 ## Site documentation
+### General content editing task
+* [[Add or remove a subpage | add-or-remove-a-subpage]]
+* [[Adding an inline link | adding-an-inline-link]]
+* [[Uploading a PDF | uploading-a-pdf]]
+* [[Front matter options | front-matter-options]]
 
+### Content specific tasks
 * [[Add an agency contact | add-an-agency-contact]]
 * [[Add a glossary term | add-a-glossary-term]]
+* [[Updating site feedback email | updating-site-feedback-email]]
 
 ## Further reading
 
