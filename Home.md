@@ -14,6 +14,10 @@ Welcome to the pra.gov wiki!
 * [[Updating sitewide settings | updating-sitewide-settings]]
 * [[Adding a link to the site feedback email address | adding-a-link-to-the-site-feedback-email-address]]
 
+### Launch specific information
+Upon launch of the website:
+* Delete the `/robots.txt` file to allow search engines to index content 
+
 ## Further reading
 - [Slide deck](files/GitHub-Training.pdf) from in-person training
 
