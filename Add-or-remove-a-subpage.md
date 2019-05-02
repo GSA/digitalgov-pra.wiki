@@ -16,5 +16,5 @@ For example, if a new page needs to be added to the "Additional resources" secti
 
 # Remove a subpage
 * To remove a subpage from an existing section, start by navigating to the proper folder in GitHub
-* Once on the page to be removed, click the trash can icon in the top right corner of the screen
+* Once on the page to be removed, click the trash can icon in the top right corner of the screen [[images/delete-file.png]]
 * Once completed, commit the file on a new branch in order to start the pull request process.
