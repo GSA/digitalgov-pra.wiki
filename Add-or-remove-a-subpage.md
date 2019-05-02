@@ -5,8 +5,8 @@ For example, if a new page needs to be added to the "Additional resources" secti
 * Click the `Create new file` button in the top right corner [[images/create-page.png]]
 * Name the new file, ensuring that there are no space or special characters in the filename [[images/name-file.png]]
 * Add the following markdown to the top of the page:
-```
----
-title: My new page
----
-```
+  ```
+  ---
+  title: My new page
+  ---
+  ```
