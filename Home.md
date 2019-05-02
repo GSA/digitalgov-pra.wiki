@@ -1,5 +1,3 @@
-Welcome to the pra.gov wiki!
-
 ## Site documentation
 ### General content editing tasks
 * [[Add or remove a subpage | add-or-remove-a-subpage]]
