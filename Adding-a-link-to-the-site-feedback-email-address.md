@@ -6,5 +6,5 @@ In order to minimize the amount of spam received by including a feedback email a
 
 For example:
 ```
-If you have questions about this privacy policy, please [email us]({% include email.html %}).
+If you have questions please [email us]({% include email.html %}).
 ```
