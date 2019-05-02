@@ -12,6 +12,7 @@ Welcome to the pra.gov wiki!
 * [[Add an agency contact | add-an-agency-contact]]
 * [[Add a glossary term | add-a-glossary-term]]
 * [[Updating sitewide settings | updating-sitewide-settings]]
+* [[Adding a link to the site feedback email address | site-feedback-email]]
 
 ## Further reading
 
