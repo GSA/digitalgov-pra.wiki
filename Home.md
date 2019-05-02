@@ -15,6 +15,7 @@
 ### Launch specific information
 Upon launch of the website:
 * Delete the `/robots.txt` file to allow search engines to index content 
+* Update the `github.default_branch` value in `_config.yml` to point to `master` instead of `demo`
 * If needed, a sitemap.xml is automatically generated and is available at `/sitemap.xml`
 
 ## Further reading
