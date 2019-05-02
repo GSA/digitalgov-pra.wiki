@@ -1,7 +1,7 @@
 Welcome to the pra.gov wiki!
 
 ## Site documentation
-### General content editing task
+### General content editing tasks
 * [[Add or remove a subpage | add-or-remove-a-subpage]]
 * [[Adding an inline link | adding-an-inline-link]]
 * [[Uploading a PDF | uploading-a-pdf]]
