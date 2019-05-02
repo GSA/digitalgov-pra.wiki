@@ -15,6 +15,7 @@ Welcome to the pra.gov wiki!
 * [[Adding a link to the site feedback email address | adding-a-link-to-the-site-feedback-email-address]]
 
 ## Further reading
+- [[Slide deck | files/GitHub-Training.pdf]] from in-person training
 
 [Federalist](https://federalist.18f.gov/): static site generator
 - [Documentation](https://federalist-docs.18f.gov/)
