@@ -10,7 +10,7 @@ Welcome to the pra.gov wiki!
 ### Content specific tasks
 * [[Add an agency contact | add-an-agency-contact]]
 * [[Add a glossary term | add-a-glossary-term]]
-* [[Updating site feedback email | updating-site-feedback-email]]
+* [[Updating sitewide settings | updating-sitewide-settings]]
 
 ## Further reading
 
