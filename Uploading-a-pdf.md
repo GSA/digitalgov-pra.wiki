@@ -7,7 +7,7 @@ In order to upload your own PDF to the website (rather than linking to an extern
 * Once completed, commit the file on a new branch in order to start the pull request process.
 
 ## Referencing the new file within a page's content
-Once the PDF has been uploaded and added to the repository, it can be referenced like a normal (internal link}[Adding-an-inline-link]. Use the following format to create a link to a PDF:
+Once the PDF has been uploaded and added to the repository, it can be referenced like a normal (internal link)[Adding-an-inline-link]. Use the following format to create a link to a PDF:
 
 ```
 [link text]({{'/uploads/name-of-pdf-file.pdf' | relative_url}})
