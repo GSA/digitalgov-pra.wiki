@@ -5,6 +5,7 @@ Welcome to the pra.gov wiki!
 * [[Add or remove a subpage | add-or-remove-a-subpage]]
 * [[Adding an inline link | adding-an-inline-link]]
 * [[Uploading a PDF | uploading-a-pdf]]
+* [[Creating anchor links | creating-anchor-links]]
 * [[Front matter options | front-matter-options]]
 
 ### Content specific tasks
