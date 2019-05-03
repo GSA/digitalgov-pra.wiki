@@ -18,6 +18,9 @@ Upon launch of the website:
 * Update the `github.default_branch` value in `_config.yml` to point to `master`
 * If needed, a sitemap.xml is automatically generated and is available at `/sitemap.xml`
 
+### Other
+* [[Directory structure | directory-structure]]
+
 ## Further reading
 - [Slide deck](files/GitHub-Training.pdf) from in-person training
 
