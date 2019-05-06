@@ -1,7 +1,5 @@
-### User Research findings
+## User Research findings
 * [[Summary| Summary]]
-
-
 
 ## Site documentation
 ### General content editing tasks
