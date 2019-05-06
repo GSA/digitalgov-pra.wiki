@@ -1,5 +1,5 @@
 # User Research findings
-* [[summary| summary]]
+* [[Summary| Summary]]
 
 
 
