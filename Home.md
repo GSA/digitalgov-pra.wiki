@@ -1,4 +1,4 @@
-# User Research findings
+### User Research findings
 * [[Summary| Summary]]
 
 
