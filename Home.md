@@ -28,6 +28,7 @@ Upon launch of the website:
 * [[Directory structure | directory-structure]]
 
 ## Further reading
+GitHub
 - [Slide deck](files/GitHub-Training.pdf) from in-person training
 
 [Federalist](https://federalist.18f.gov/): static site generator
