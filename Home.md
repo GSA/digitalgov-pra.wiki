@@ -24,6 +24,7 @@ Upon launch of the website:
 ### Design
 * [[Design principles | design-principles]]
 * Style guide
+* Making accessible design choices
 
 ### Other
 * [[Directory structure | directory-structure]]
