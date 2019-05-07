@@ -24,7 +24,9 @@ Upon launch of the website:
 ### Design
 * [[Design principles | design-principles]]
 * Style guide
-* Making accessible design choices
+
+### Making accessible choices
+* TBA: choices for this site (no images, accessible colors)
 
 ### Other
 * [[Directory structure | directory-structure]]
