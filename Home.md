@@ -1,4 +1,4 @@
-## User Research findings
+## User research
 * [[Summary| Summary]]
 
 ## Site documentation
