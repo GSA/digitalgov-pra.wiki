@@ -11,6 +11,7 @@ Phase 2 proposed solutions:
 
 ## Phase 2 identifying the target user and creating a prototype:
 During an in person workshop with 18F and OIRA the team determined that novice PRA users at small agencies were in the most the pain around the process, since this group of users didn’t have support at their agencies in putting together PRA packages. We decided to develop and test a prototype that would aim to answer the most basic PRA questions; What is the PRA? Why is it important? Does it apply to my work? If the PRA applies, which clearance, do I need? 
+
 [The Prototype](https://gsa.invisionapp.com/share/5UQH5H5H9RW#/327777014_Home_Page)
  
 
