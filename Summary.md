@@ -51,10 +51,17 @@ We took common scenarios users encountered when working with the PRA and used th
 
 [PRA Content Development]( https://app.mural.co/t/gsa6/m/gsa6/1550762346810/e11b53ad21a12e15534e08ca2599dbc857877466)
 
-Phase 3 card sort and site map:
+## Phase 3 card sort and site map:
 Having agreed to what content would help users succeed in their PRA related tasks, OIRA desk officers, members of CAPRA (The PRA Community of Practice), and novice users participated in a card sort to organize the site’s content. Participants worked in groups of 2-3 and categorized what we had determined to be the content that should live on the site. They also added content and categories as they saw fit. Based on the results of the card sort, we organized the content into the following categories: About the PRA, Do I need clearance, PRA approval process, Clearance types, Estimating burden, Additional resources, Get Help, and Glossary. 
 
 [PRA Site Map]( https://app.mural.co/t/gsa6/m/gsa6/1551985287928/7b13c2be0baec9331276735265f44f3751b2332d)
+
+## Phase 3 testing the MVP: 
+We conducted research with users in order to get initial thoughts on the site’s content, navigation, contact page, process diagram, homepage, and the glossary. Based on the feedback from users we iterated on all areas of the site we tested. Here’s a detailed look at what we heard: 
+
+[PRA MVP Research Overview](https://app.mural.co/t/gsa6/m/gsa6/1553607057908/1bfc918c91f2f479f2874434af64cebb2a2616a6)
+
+
 
 
 
