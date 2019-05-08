@@ -21,6 +21,28 @@ Phase 2 user reactions to the initial prototype:
 
 [User Feedback from the Prototype from 5 novice (1 year or less PRA users)](https://app.mural.co/t/gsa6/m/gsa6/1542215366321/da647d8e170a6346d60e903f304662034083cc4b)
 
+Phase 2 survey of desk officers (Identifying the most common PRA questions):
+We surveyed 23 OIRA Desk Officers to understand what types of questions they receive from PRA users. The survey found that the most common questions asked of OIRA desk officers were: Do I need clearance for a certain activity? How long will it take? What type of clearance do I need? Do I need to submit a change request or revision? Desk officers were also spending about 2 hours per week responding to basic PRA questions and 2 hours per week providing PRA training to agency employees.
+
+What types of basic questions do agency employees ask about the PRA? Select all that apply:
+
+
+| Question      | %  Officers who receive this question |
+| ----------- | ----------- |
+| Do I need clearance for a certain activity? | 86.96%      |
+| Where do I start? | 21.74%       |
+| How long will it take? | 69.57%      |
+| What type of clearance to I need? (fast track, generic, etc.) | 69.57%      |
+| Do I need to submit a change request or a revision? | 65.22% |
+| How do I calculate burden? | 47.83%      |
+| Can I have an example? | 60.87%       |
+| Where can I find guidance from OMB? | 56.52%      |
+| Who can help me at my agency? | 30.43%       |
+| Do I need clearance for a certain activity? | 86.96%      |
+| Other questions | 17.39%       |
+
+
+
 
 
 
