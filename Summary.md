@@ -17,11 +17,11 @@ During an in person workshop with 18F and OIRA the team determined that novice P
 ## Phase 2 testing the prototype:
 In order to gut check our assumption that answering basic questions around the PRA would solve the problem for users at small agencies, we tested the prototype with users to get initial reactions. We hoped to learn the following; Do users understand the content? Are users able to navigate the tool? Does the tool provide them the information they need for deciding whether or not to get a clearance and what kind? Does the tool change the user's perception of the PRA? 
 
-Phase 2 user reactions to the initial prototype: 
+## Phase 2 user reactions to the initial prototype: 
 
 [User Feedback from the Prototype from 5 novice (1 year or less PRA users)](https://app.mural.co/t/gsa6/m/gsa6/1542215366321/da647d8e170a6346d60e903f304662034083cc4b)
 
-Phase 2 survey of desk officers (Identifying the most common PRA questions):
+## Phase 2 survey of desk officers (Identifying the most common PRA questions):
 We surveyed 23 OIRA Desk Officers to understand what types of questions they receive from PRA users. The survey found that the most common questions asked of OIRA desk officers were: Do I need clearance for a certain activity? How long will it take? What type of clearance do I need? Do I need to submit a change request or revision? Desk officers were also spending about 2 hours per week responding to basic PRA questions and 2 hours per week providing PRA training to agency employees.
 
 What types of basic questions do agency employees ask about the PRA? Select all that apply:
@@ -46,6 +46,10 @@ What types of basic questions do agency employees ask about the PRA? Select all 
 | Responding to basic PRA questions that could be avoided if agency employees had a better understanding of the PRA? | 1.7 hours per week     |
 | How often (trainings per year) do you provide training on basic PRA issues for agency staff?  | 2.2 times per year       |
 
+## Phase 3 site requirements and content development:
+We took common scenarios users encountered when working with the PRA and used them to establish what some likely goals would be for users. Then, we determined what success in accomplishing those goals would look like for users. Based on what users needed to succeed, we determined what content had to be included on the site. 
+
+[PRA Content Development]( https://app.mural.co/t/gsa6/m/gsa6/1550762346810/e11b53ad21a12e15534e08ca2599dbc857877466)
 
 
 
