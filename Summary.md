@@ -61,6 +61,10 @@ We conducted research with users in order to get initial thoughts on the site’
 
 [PRA MVP Research Overview](https://app.mural.co/t/gsa6/m/gsa6/1553607057908/1bfc918c91f2f479f2874434af64cebb2a2616a6)
 
+## Phase 3 testing how users perceive the site:
+We conducted research to understand user’s perception of the site including, how the site feels, who users think the site is for and who users believe authored the site. We also used the task based scenarios we created in Phase 3 to see if the site would help users achieve their tasks. Users were able to use the site to get through the scenarios and trusted the site overall. 
+
+
 
 
 
