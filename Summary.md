@@ -14,6 +14,15 @@ During an in person workshop with 18F and OIRA the team determined that novice P
 
 [The Prototype](https://gsa.invisionapp.com/share/5UQH5H5H9RW#/327777014_Home_Page)
 
+## Phase 2 testing the prototype:
+In order to gut check our assumption that answering basic questions around the PRA would solve the problem for users at small agencies, we tested the prototype with users to get initial reactions. We hoped to learn the following; Do users understand the content? Are users able to navigate the tool? Does the tool provide them the information they need for deciding whether or not to get a clearance and what kind? Does the tool change the user's perception of the PRA? 
+
+Phase 2 user reactions to the initial prototype: 
+
+[User Feedback from the Prototype from 5 novice (1 year or less PRA users)](https://app.mural.co/t/gsa6/m/gsa6/1542215366321/da647d8e170a6346d60e903f304662034083cc4b)
+
+
+
 
  
 
