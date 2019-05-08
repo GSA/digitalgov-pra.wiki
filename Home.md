@@ -24,6 +24,7 @@ Upon launch of the website:
 ### Design
 * [[Design principles | design-principles]]
 * Style guide
+* Logo and social media assets
 
 ### Making accessible choices
 * TBA: choices for this site (no images, accessible colors)
