@@ -41,6 +41,13 @@ What types of basic questions do agency employees ask about the PRA? Select all 
 | Do I need clearance for a certain activity? | 86.96%      |
 | Other questions | 17.39%       |
 
+| Activity       | Time spent |
+| ----------- | ----------- |
+| Responding to basic PRA questions that could be avoided if agency employees had a better understanding of the PRA? | 1.7 hours per week     |
+| How often (trainings per year) do you provide training on basic PRA issues for agency staff?  | 2.2 times per year       |
+
+
+
 
 
 
