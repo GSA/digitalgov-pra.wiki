@@ -23,8 +23,8 @@ Upon launch of the website:
 
 ### Design
 * [[Design principles | design-principles]]
-* Color
-* Typography
+* [[ Color | Color ]]
+* [[Typography | typography]]
 * [[Logo and social media assets| Logo-and-social-media-assets]]
 
 ### Making accessible choices
