@@ -1,3 +1,3 @@
-PRA Guide Palette
+## PRA Guide Palette
 
 [[images/Colors.jpg]]
