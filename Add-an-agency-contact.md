@@ -8,6 +8,7 @@ The format for adding a new agency is:
     "short": "GSA",
     "office": "Regulatory Secretariat Division",
     "website": "https://www.gsa.gov/about-us/organization/office-of-governmentwide-policy/office-of-acquisition-policy/governmentwide-acq-policy/regulatory-secretariat-division",
+    "internal": https://link.to/optional/internal/website
     "phone": "202-501-4755",
     "email": "GSARegSec@gsa.gov"
   }

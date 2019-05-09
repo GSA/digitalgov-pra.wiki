@@ -1,4 +1,5 @@
-Welcome to the pra.gov wiki!
+## User research
+* [[Summary| Summary]]
 
 ## Site documentation
 ### General content editing tasks
@@ -14,8 +15,27 @@ Welcome to the pra.gov wiki!
 * [[Updating sitewide settings | updating-sitewide-settings]]
 * [[Adding a link to the site feedback email address | adding-a-link-to-the-site-feedback-email-address]]
 
+### Launch specific information
+Upon launch of the website:
+* Delete the `/robots.txt` file to allow search engines to index content 
+* Update the `github.default_branch` value in `_config.yml` to point to `master`
+* If needed, a sitemap.xml is automatically generated and is available at `/sitemap.xml`
+
+### Design
+* [[Design principles | design-principles]]
+* Color
+* Typography
+* [[Logo and social media assets| Logo-and-social-media-assets]]
+
+### Making accessible choices
+* TBA: choices for this site (no images, accessible colors)
+
+### Other
+* [[Directory structure | directory-structure]]
+
 ## Further reading
-- [[Slide deck | files/GitHub-Training.pdf]] from in-person training
+GitHub
+- [Slide deck](files/GitHub-Training.pdf) from in-person training
 
 [Federalist](https://federalist.18f.gov/): static site generator
 - [Documentation](https://federalist-docs.18f.gov/)
