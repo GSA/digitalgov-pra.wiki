@@ -1,4 +1,4 @@
-# Design Principles
+# How we created these
 
 We designed the PRA Guide based on conversations with desk officers, PRA officers and federal workers who were new to the PRA. In March 2019 we held a workshop for ~20 stakeholders from across these groups to learn more about:
 
@@ -10,6 +10,8 @@ We designed the PRA Guide based on conversations with desk officers, PRA officer
 [You can see the responses to our workshop questions here.](https://app.mural.co/t/gsa6/m/gsa6/1551989487227/77729851aa31e3cf94fdab9fef07d70051128bfe)
 
 Within our diverse set of experiences and expertise, we repeatedly heard similar needs and goals. Based on this discussion we developed the following design principles to help guide our initial site's design and content. 
+
+# Principles
 
 ## The PRA Guide is trusted
 Users should be confident that the site’s guidance is endorsed by OIRA and rooted in PRA realities. 
