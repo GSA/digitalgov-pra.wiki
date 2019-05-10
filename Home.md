@@ -1,5 +1,7 @@
 ## User research
-* [[Summary| Summary]]
+- [[Summary| Summary]]
+- [Ethics and Privacy in User Research](files/Ethics and Privacy in User Research.pdf)
+- [OIRA User Research Training](files/OIRA User Research Training.pdf)
 
 ## Site documentation
 ### General content editing tasks
