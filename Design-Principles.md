@@ -5,13 +5,15 @@ We designed the PRA Guide based on conversations with desk officers, PRA officer
 * What they hoped the PRA guide would help them do
 * The words they wanted to use to describe the PRA guide in a year
 * The words they *did not* wanted to use to describe the PRA guide in a year
-* Specific actions that would contribute to these outcomes
+* What could happen to make these items true 
 
 [The exercise we used](files/design-principles-exercise.pdf)
 
 [You can see the responses to our workshop questions here.](https://app.mural.co/t/gsa6/m/gsa6/1551989487227/77729851aa31e3cf94fdab9fef07d70051128bfe)
 
-Within our diverse set of experiences and expertise, we repeatedly heard similar needs and goals. Based on this discussion we developed the following design principles to help guide our initial site's design and content. 
+Even among a diverse set of experiences and expertise with the PRA, we heard similar needs, aspirations and concerns. We used this discussion to create the following design principles to help guide our initial site's design and content. 
+
+These principles are not set in stone. They should be revisited periodically as the guide grows and as more user research is conducted. 
 
 # Principles
 
@@ -25,7 +27,7 @@ How we can accomplish this:
 
 
 ## The PRA Guide is helpful
-PRA officials should feel supported by curated, clear guidance and empowered to share pra.gov with colleagues.
+PRA officials should feel supported by curated, clear guidance and empowered to share the PRA guide with colleagues.
 
 How we can accomplish this:
 * Guide users to their next action. 
