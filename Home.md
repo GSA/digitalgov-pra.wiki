@@ -1,5 +1,7 @@
 ## User research
 * [[Summary| Summary]]
+* [Ethics and Privacy in User Research](files/user-research-ethics.pdf)
+* [OIRA User Research Training](files/user-research-training.pdf)
 
 ## Site documentation
 ### General content editing tasks
@@ -8,6 +10,7 @@
 * [[Uploading a PDF | uploading-a-pdf]]
 * [[Creating anchor links | creating-anchor-links]]
 * [[Front matter options | front-matter-options]]
+* [[Directory structure | directory-structure]]
 
 ### Content specific tasks
 * [[Add an agency contact | add-an-agency-contact]]
@@ -25,13 +28,10 @@ Upon launch of the website:
 * [[Design principles | design-principles]]
 * [[ Color | Color ]]
 * [[Typography | typography]]
-* [[Logo and social media assets| Logo-and-social-media-assets]]
+* [[Logo and social media assets| Logo]]
 
 ### Making accessible choices
 * TBA: choices for this site (no images, accessible colors)
-
-### Other
-* [[Directory structure | directory-structure]]
 
 ## Further reading
 GitHub
