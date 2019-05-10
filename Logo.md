@@ -34,5 +34,3 @@ Download icon files (svg and png)
 
 ## on dark background
 [[images/logo assets/Icon/icon--darkbg.svg]]
-
-# Social media assets
