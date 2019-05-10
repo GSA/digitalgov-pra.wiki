@@ -10,6 +10,7 @@
 * [[Uploading a PDF | uploading-a-pdf]]
 * [[Creating anchor links | creating-anchor-links]]
 * [[Front matter options | front-matter-options]]
+* [[Directory structure | directory-structure]]
 
 ### Content specific tasks
 * [[Add an agency contact | add-an-agency-contact]]
@@ -31,9 +32,6 @@ Upon launch of the website:
 
 ### Making accessible choices
 * TBA: choices for this site (no images, accessible colors)
-
-### Other
-* [[Directory structure | directory-structure]]
 
 ## Further reading
 GitHub
