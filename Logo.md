@@ -1,4 +1,3 @@
-# Logo
 [Download logo assets](files/logo-files.zip) (png and svg) 
 
 ## On light background
