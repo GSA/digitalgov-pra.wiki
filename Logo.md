@@ -1,5 +1,4 @@
 # Logo
-Download logo files (svg and png)
 
 ## On light background
 [[images/logo assets/Logo/svgs/guide-to-pra--desktop--light.svg]]
@@ -27,10 +26,12 @@ You can also chose to render the text as HTML using the following values:
 
 # Icon
 
-Download icon files (svg and png)
-
 ## On light background
 [[images/logo assets/Icon/icon.svg]]
-
 ## on dark background
 [[images/logo assets/Icon/icon--darkbg.svg]]
+
+
+# On social media
+
+[[images/logo assets/logo-title-card.jpg]]
