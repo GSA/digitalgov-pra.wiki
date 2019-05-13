@@ -32,6 +32,7 @@ Upon launch of the website:
 
 ### Accessibility
 * [[Accessible choices | Accessible-Choices]]
+* [[Release checklist | Release-Checklist]]
 
 ## Further reading
 GitHub
