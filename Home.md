@@ -30,8 +30,8 @@ Upon launch of the website:
 * [[Typography | typography]]
 * [[Logo and social media assets| Logo]]
 
-### Making accessible choices
-* TBA: choices for this site (no images, accessible colors)
+### Accessibility
+* [[Accessible choices | Accessible-Choices]]
 
 ## Further reading
 GitHub
