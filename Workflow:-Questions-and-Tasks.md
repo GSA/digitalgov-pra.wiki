@@ -1,5 +1,9 @@
 # Workflow: Questions and Tasks
 
+Follow this workflow to answer questions about and do work on site content. You might be able to skip some of the questions based on the nature of the content and scope of change, but all of them are worth a run-through!
+
+PLAN → CREATE → REVISE → APPROVE → TEST  → PUBLISH
+
 ## PLAN 
 ### QUESTIONS TO ASK:
 1. Does this content already exist, and in what format? 
