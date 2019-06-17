@@ -1,7 +1,7 @@
 In order to upload your own PDF to the website (rather than linking to an external PDF), the first step is to add the file to the repository. To do so, follow these steps:
 
 ## Uploading the new file
-* Rename your filename to remove all spaces — (e.g. `supporting-statement-a.pdf`)
+* Remove all spaces from your filename before uploading (e.g. `supporting-statement-a.pdf`)
 * Navigate to the [/uploads/](https://github.com/GSA/pra.gov/tree/demo/uploads) folder on GitHub
 * Click the `Upload files` button [[images/upload-file.png]]
 * Add the PDF file using the GitHub upload interface
